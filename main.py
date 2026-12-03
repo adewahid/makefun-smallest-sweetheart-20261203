@@ -14,6 +14,5 @@ s=f"{n}, {M[m]}! i'm here with you"
 if r:s+=', thinking of '+' and '.join(r)
 p=[t[11:]for t in h if t[:11]=='companion: ']
 if p and L(s)==L(p[-1]):s+=' again'
-e=[]
-[e.append(x)for x in N(g)if x not in e]
+e=['mentioned '+x for x in dict.fromkeys(N(g))]
 json.dump({'reply':s,'remember':e},open('/output/'+f[7:-3]+'.out','w'))
